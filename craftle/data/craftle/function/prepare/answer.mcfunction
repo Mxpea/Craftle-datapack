@@ -531,7 +531,7 @@ execute if score type craftle_table matches 47 run data modify storage craftle:a
 execute if score type craftle_table matches 47 run data modify storage craftle:answer craft_5 set value "#craftle:eggs"
 execute if score type craftle_table matches 47 run data modify storage craftle:answer craft_6 set value "minecraft:sugar"
 execute if score type craftle_table matches 47 run data modify storage craftle:answer craft_7 set value "minecraft:wheat"
-execute if score type craftle_table matches 47 run data modify storage craftle:answer craft_8 set value "minecraft:dropper"
+execute if score type craftle_table matches 47 run data modify storage craftle:answer craft_8 set value "minecraft:wheat"
 execute if score type craftle_table matches 47 run data modify storage craftle:answer craft_9 set value "minecraft:wheat"
 
 #金苹果
